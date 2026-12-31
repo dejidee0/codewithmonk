@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { projects } from '../projects';
+import { ProjectCard, SectionLabel } from '../components/site';
+export const metadata = { title: 'Selected Work', description: 'Client commissioned platforms and KultVibe, an original product in development.' };
+export default function WorkPage(){return <div className="page-wrap inner-page"><SectionLabel n="01" right="CLIENT COMMISSIONS + OWN PRODUCT">SELECTED WORK</SectionLabel><div className="inner-heading"><p className="eyebrow">ARCHITECTURE · ENGINEERING · FREELANCE DELIVERY</p><h1>Built from<br/><em>the ground up.</em></h1><p className="inner-intro">I architect and lead custom platform builds independently for businesses. Each client engagement here was commissioned by the people behind the brand. KultVibe is my own product, currently in development.</p></div><div className="project-grid work-grid">{projects.map((project,index)=><ProjectCard key={project.slug} project={project} index={index}/>)}</div><div className="project-note">A closer look at the brief, my role and the technical work is available on each case study.</div></div>}
